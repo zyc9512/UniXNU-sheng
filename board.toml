@@ -14,8 +14,9 @@
 
 
 ["userdata"]
-"first_lba" = 3094592
-"last_lba" = 64007162
+# local fork: macOS root lives on the dedicated 250 GiB unixnu partition
+"first_lba" = 137082624
+"last_lba" = 202618623
 "lba_bytes" = 4096
 
 
